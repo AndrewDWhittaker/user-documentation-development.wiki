@@ -10,4 +10,4 @@ This is my documentation.
 | test1 | test2 | test2 |
 | item1 | item2 | item3 |
 
-
+![Andrew Whittaker headshot](https://github.com/AndrewDWhittaker/user-documentation-development/blob/main/Faceshot.jpg)
