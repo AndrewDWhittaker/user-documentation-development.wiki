@@ -11,3 +11,7 @@ This is my documentation.
 | item1 | item2 | item3 |
 
 ![Andrew Whittaker headshot](https://github.com/AndrewDWhittaker/user-documentation-development/blob/main/Faceshot.jpg)
+
+
+
+If you have any questions, feel free to email me at [adwhittaker@hotmail.com](mailto:adwhittaker@hotmail.com).
