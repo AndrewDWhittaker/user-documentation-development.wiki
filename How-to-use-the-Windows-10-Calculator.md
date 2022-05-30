@@ -8,6 +8,7 @@ You can use the calculator to do:
 * Multiply numbers
 * Save a number
 * Work with percentiles
+
 And much, much more. But for now, we'll just cover the basics.
 
 ### Example
