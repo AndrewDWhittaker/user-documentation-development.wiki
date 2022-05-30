@@ -13,4 +13,4 @@ And much, much more. But for now, we'll just cover the basics.
 
 ### Example
 
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+![Calculator Screenshot](https://github.com/AndrewDWhittaker/user-documentation-development/blob/main/Calculator%20App.png?raw=true)
